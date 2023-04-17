@@ -1,1 +1,0 @@
-[Schema](https://github.com/sarahmoore19/ipsi.wiki.git)
