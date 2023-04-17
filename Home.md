@@ -1,1 +1,1 @@
-Schema
+# Welcome to my Ipsi wiki!
