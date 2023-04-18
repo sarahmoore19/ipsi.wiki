@@ -40,4 +40,4 @@
 On the home page `/` I will see a landing page with all products displayed, a nav bar with login/logout/signup buttons, and a store icon when logged in which will bring me to a page `/stores` with all my stores where I can create, delete, and update the stores, and I can click on each store to bring me to the store details page  `/stores/:storeId`
 
 ## Products
-On each store page `stores/:storeId` I can create a new product for that store, view all the products for that store, and click on a product which will bring me to a product detail page `products/:productId` where I can update and delete each product
+On each store page `/stores/:storeId` I can create a new product for that store, view all the products for that store, and click on a product which will bring me to a product detail page `/products/:productId` where I can update and delete each product
