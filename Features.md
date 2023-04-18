@@ -8,13 +8,14 @@
 ## 2. Hosting on Render
 
 ## 3. Stores CRUD
-* Logged in users can create a store (to add products to)
+* logged in users will be able to see all their stores
+* Logged in users can create a store
 * They can update the store by changing the name, and adding products to that store
 * They will be able to delete any store of theirs
 
 ## 4. Products CRUD
 * Users will be able to see all listings
-* Logged in users will be able to see their own listings
+* Logged in users will be able to see their listings in each of their stores
 * Logged in users will be able to create listings in any of their stores
 * Logged in users will be able to update the price, description, and name of their products
 * Logged in users will be able to delete a product
