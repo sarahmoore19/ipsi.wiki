@@ -20,7 +20,7 @@
 * Logged in users will be able to delete a product
 
 ## 5. Additional features to be completed later
-* Product Categories
-* Shopping Cart and checkout
+* Product categories
+* Shopping cart and checkout
 * Search 
 * Favorite/save a product
