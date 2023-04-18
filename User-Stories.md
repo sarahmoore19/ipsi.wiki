@@ -36,8 +36,8 @@
     * I can log out of my account and be redirected to a page displaying products.
       * So that I can easily log out to keep my information secure.
 
-## Products
-On the home page I will see a landing page with products displayed, and a nav bar with login/logout/signup buttons, a store icon when logged in which will bring me to a page where I can go to the individual stores, create, delete, and update my stores
+## Stores
+On the home page I will see a landing page with all products displayed, a nav bar with login/logout/signup buttons, and a store icon when logged in which will bring me to a page with all my stores where I can create, delete, and update the stores, and I can click on each store to bring me to the store details page
 
-## Stores 
-in each store page I can create a new products, view all products for that store, and click on a product which will bring me to a product page where I can update and delete each product
+## Products
+On each store page I can create a new product for that store, view all the products for that store, and click on a product which will bring me to a product detail page where I can update and delete each product
