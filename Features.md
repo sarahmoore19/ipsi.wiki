@@ -18,6 +18,7 @@
 * Logged in users will be able to see their listings in each of their stores
 * Logged in users will be able to create listings in any of their stores
 * Logged in users will be able to update the price, description, and name of their products
+* Logged in users will be able to add and delete pictures of their product
 * Logged in users will be able to delete a product
 
 ## 5. Additional features to be completed later
